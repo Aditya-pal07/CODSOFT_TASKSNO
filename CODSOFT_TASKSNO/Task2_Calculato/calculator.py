@@ -37,7 +37,7 @@ while True:
     else:
         print("Invalid operation!")
 
-    again= input("\nDo you want to calculate again? (yes/no): ") # this line is for calculating againg .
+    again= input("\nDo you want to calculate again? (yes/no): ") 
 
     if again.lower() != "yes":              
         print("Calculator closed. Thank you!")
