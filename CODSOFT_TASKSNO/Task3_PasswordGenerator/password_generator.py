@@ -9,7 +9,7 @@ if length <= 0:
     print("Please enter a valid password length!")
 
 else:
-    characters = string.ascii_letters + string.digits
+    characters = string.ascii_letters + string.digits + string.punctuation
 
     password = ""
 
